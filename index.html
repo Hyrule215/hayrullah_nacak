@@ -3,17 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anasayfa</title>
-    <link rel="stylesheet" href="styles/style1.css">
+    <title>Retro Konsol Arşivi | Ana Sayfa</title>
+    <link rel="icon" href="images/ikon.png">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Anasayfa</h1>
-    <ul>
-        <li><a class="active" href="index.html">Anasayfa</a></li>
-        <li><a href="urunler.html">Ürünler</a></li>
-        <li><a href="hakkimizda.html">Hakkımızda</a></li>
-        <li><a href="iletisim.html">İletişim</a></li>
-        <li><a href="login.html">Giriş Yap</a></li>
-    </ul>
+
+<div class="kapsayici">
+    <div class="icerik">
+        <img src="images/logo.png" alt="Retro Konsol Arşivi Logosu" class="logo">
+        <h1>RETRO OYUN KONSOLLARI (1977–2001)</h1>
+        <p>1970'lerin sonundan 2000'lerin başına kadar çıkan klasik ev konsollarını, tarihçelerini ve donanım özelliklerini bu sitede bir araya getirdim.</p>
+
+        <img src="images/hero.jpg" alt="Klasik Oyun Konsolları">
+
+        <h2>Dönemlere Kısa Bakış</h2>
+        <p>Kartuşlu ilk sistemlerden 8-bit ve 16-bit rekabetine, oradan da CD ve DVD kullanan üç boyutlu konsollara kadar olan süreci aşağıda özetledim.</p>
+
+        <div class="kart">
+            <h3>1977–1988 — Kartuşlu İlk Sistemler</h3>
+            <p>Atari 2600 ile kaset değiştirerek farklı oyun oynama dönemi yaygınlaştı. Ardından NES ve Sega Master System 8-bit grafiklerle pazarı büyüttü.</p>
+            <a href="sayfalar/tarihce.html">Tarihçeye Git</a>
+        </div>
+
+        <div class="kart">
+            <h3>1988–1996 — 16-Bit ve İlk 3D Konsollar</h3>
+            <p>Sega Mega Drive ile Super Nintendo arasındaki rekabet oyun dünyasını hızlandırdı. 1994'te PlayStation ve Saturn ile CD dönemi, Nintendo 64 ile 3D grafikler öne çıktı.</p>
+            <a href="sayfalar/konsollar.html">12 Konsolu İncele</a>
+        </div>
+
+        <div class="kart">
+            <h3>1998–2001 — Altıncı Nesil Dönemi</h3>
+            <p>Sega Dreamcast, PlayStation 2, Nintendo GameCube ve ilk Xbox ile birlikte oyun konsolları hem grafik hem de depolama bakımından büyük bir sıçrama yaptı.</p>
+            <a href="sayfalar/karsilastirma.html">Karşılaştırma Tablosunu Gör</a>
+        </div>
+
+        <h4>Sitede Neler Var?</h4>
+        <ul type="square">
+            <li>1972'den 2001'e kadar konsolların gelişim tarihçesi</li>
+            <li>Kronolojik sırayla 12 klasik oyun konsolunun tanıtımı</li>
+            <li>İşlemci, bellek, medya ve satış sayılarını gösteren karşılaştırma tablosu</li>
+            <li>İletişim bilgileri ve öneri formu</li>
+        </ul>
+    </div>
+
+    <div class="sagmenu">
+        <h2>RETRO KONSOLLAR</h2>
+        <p>Klasik Konsol Rehberi</p>
+
+        <form class="arama" action="https://www.youtube.com/results" method="get" target="_blank">
+            <input type="text" name="search_query" placeholder="Konsol videosu ara...">
+            <button type="submit">ARA</button>
+        </form>
+
+        <ul class="menu">
+            <li><a href="index.html" class="aktif">ANA SAYFA</a></li>
+            <li><a href="sayfalar/tarihce.html">TARİHÇE</a></li>
+            <li><a href="sayfalar/konsollar.html">KONSOLLAR</a></li>
+            <li><a href="sayfalar/karsilastirma.html">KARŞILAŞTIRMA</a></li>
+            <li><a href="sayfalar/hakkinda.html">HAKKINDA</a></li>
+        </ul>
+    </div>
+</div>
+
 </body>
 </html>
